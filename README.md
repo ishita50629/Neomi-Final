@@ -110,16 +110,7 @@ Derives all onboarding behaviour from 4 inputs:
 ### Lightweight RAG (`handbook.js`)
 The HR handbook is split into 8 topic sections. `detectHandbookTopic()` maps user queries to the right section via keyword matching. Only the matched section is sent to the AI — not the full handbook — reducing hallucination and token cost.
 
----
 
-## Build for Production
-
-```bash
-npm run build
-# Output: dist/
-```
-
----
 
 ## Requirements
 
